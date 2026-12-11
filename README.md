@@ -19,7 +19,7 @@ AI guidance.
 > **Project Status**
 >
 > Actively developed and running in production, preparing real candidates for the
-> 1st and 2nd phases of the Brazilian Bar Exam.
+> 1st phase of the Brazilian Bar Exam.
 
 <br>
 
@@ -62,9 +62,8 @@ The result is preparation guided by **evidence, not guesswork**.
 | **Training & Mock Exams** | Free practice, timed practice, official mirror exams, and an intelligent mock generator that balances difficulty against the official OAB matrix. |
 | **Adaptive Study Engine** | Per-discipline progress tracking and personalized weekly study trails that adapt as performance evolves. |
 | **Behavioral Analytics** | A readiness score and behavioral insights surfaced on a clear performance dashboard that shows where points are being lost. |
-| **Phase-Specific AI Coaching** | A conversational AI tutor with dedicated engines for the 1st phase (accuracy & consistency) and 2nd phase (legal drafting & execution). |
+| **AI Tutoring** | A conversational tutor that helps candidates review mistakes and build accuracy and consistency for the 1st phase. |
 | **Adaptive AI Coach** | Guidance grounded in each candidate's real performance data, so coaching reflects their actual progress rather than generic advice. |
-| **Multi-Phase Architecture** | A single account with one active phase at a time, with onboarding, diagnostics, telemetry, and AI tailored to each phase of the exam. |
 | **Operations & Governance** | Distinct dashboards for students, admins, and super admins, with content governance, report queues, and a configurable registration-approval gate. |
 
 ---
@@ -205,7 +204,6 @@ _Diagram screen for the GenPulse platform._
 ## Roadmap
 
 - Deeper behavioral analytics and readiness modeling
-- Expanded AI coaching for the 2nd phase (legal drafting and discursive review)
 - Continuous calibration of the adaptive engine with real usage data
 - Richer mock-exam intelligence and difficulty modeling
 - Public documentation site
